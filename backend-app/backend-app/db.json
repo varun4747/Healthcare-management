@@ -1,0 +1,338 @@
+{
+  "users": [
+    {
+      "email": "test@gmail.com",
+      "password": "$2a$10$mzOTXJbPzRex0vyJ/7xsw.s5/1tYWoh2mmN5wtxTsbYNG40vPP89y",
+      "name": "test",
+      "phone": "9988776655",
+      "id": 1
+    },
+    {
+      "email": "ramu@gmail.com",
+      "password": "$2a$10$4MFH4lWwVxguOy6K9z9RJ.GMVcNy17qS0ytDKhOYZOI4knfIWMFPS",
+      "name": "ramu",
+      "phone": "9988776655",
+      "id": 2
+    },
+    {
+      "email": "rajesh@gmail.com",
+      "password": "$2a$10$FU6lO0hNse20vZ0DGCWqWupH1Km.tec6IlpumrjfpCmBBtQahZP62",
+      "name": "rajesh",
+      "phone": "9988776655",
+      "id": 3
+    },
+    {
+      "email": "testing@gmail.com",
+      "password": "$2a$10$EpohcXXAgYuBGSo1pJzF4OkG1sQrIK9.2oJ7UgjtvxhVxwRiIOygm",
+      "name": "testing",
+      "phone": "9988776655",
+      "id": 4
+    },
+    {
+      "email": "demo@gmail.com",
+      "password": "$2a$10$TAAtVYzI1ALHPBmC8la7futbVY8Cq9i1YGIHIyCOpqSg/YpLEWKMm",
+      "name": "demo",
+      "phone": "9988776655",
+      "id": 5
+    },
+    {
+      "email": "raju@gmail.com",
+      "password": "$2a$10$Rb2rmFEjedve.tsCZznbs.AfOJuceLAnP9LBM1AP37RTdxHSrZFoe",
+      "name": "raju",
+      "phone": "9977665544",
+      "id": 6
+    },
+    {
+      "email": "jagadeesh@gmail.com",
+      "password": "$2a$10$vexJK3ybrpvV/cxW84Z50eUH6bHeSkCHDPW3d.72kSJkFKOy8GNB6",
+      "name": "Jagadeesh kumar",
+      "phone": "8899667744",
+      "id": 7
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Rahul Mehta",
+      "position": "Software Engineer",
+      "salary": 60000,
+      "createdAt": "2025-12-09T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Sneha Gupta",
+      "position": "Project Manager",
+      "salary": 85000,
+      "createdAt": "2025-12-09T10:05:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Arjun Rao",
+      "position": "UI/UX Designer",
+      "salary": 55000,
+      "createdAt": "2025-12-09T10:10:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Nisha Reddy",
+      "position": "QA Engineer",
+      "salary": 50000,
+      "createdAt": "2025-12-09T10:15:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Karan Patel",
+      "position": "DevOps Engineer",
+      "salary": 70000,
+      "createdAt": "2025-12-09T10:20:00Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Anil Kumar",
+      "email": "anil.kumar@gmail.com",
+      "password": "anil@123",
+      "specialization": "Cardiologist",
+      "experience": 12
+    },
+    {
+      "id": 2,
+      "name": "Dr. Priya Sharma",
+      "email": "priya.sharma@gmail.com",
+      "password": "priya@123",
+      "specialization": "Dermatologist",
+      "experience": 8
+    },
+    {
+      "id": 3,
+      "name": "Dr. Ravi Teja",
+      "email": "raviteja@gmail.com",
+      "password": "ravi@123",
+      "specialization": "Orthopedic",
+      "experience": 10
+    },
+    {
+      "id": 4,
+      "name": "Dr. Sneha Reddy",
+      "email": "sneha.reddy@gmail.com",
+      "password": "sneha@123",
+      "specialization": "Gynecologist",
+      "experience": 7
+    },
+    {
+      "id": 5,
+      "name": "Dr. Mahesh Rao",
+      "email": "mahesh.rao@gmail.com",
+      "password": "mahesh@123",
+      "specialization": "Neurologist",
+      "experience": 15
+    },
+    {
+      "name": "Dr. Jhon Robin",
+      "email": "jhon@gmail.com",
+      "password": "jhon123@",
+      "specialization": "Cardiology",
+      "experience": "13",
+      "id": 6
+    }
+  ],
+  "appointments": [
+    {
+      "patientId": "5",
+      "doctorId": "4",
+      "selectedService": "Vaccination",
+      "appointmentDate": "2026-01-22",
+      "appointmentTime": "11:12",
+      "appointmentNotes": "na",
+      "suggestedMedicines": [],
+      "id": 1
+    },
+    {
+      "patientId": "5",
+      "doctorId": "1",
+      "selectedService": "Eye Examination",
+      "appointmentDate": "2026-01-30",
+      "appointmentTime": "11:17",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "id": 2
+    },
+    {
+      "patientId": "5",
+      "doctorId": "3",
+      "selectedService": "Eye Examination",
+      "appointmentDate": "2026-01-31",
+      "appointmentTime": "11:19",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "id": 3
+    },
+    {
+      "patientId": "5",
+      "doctorId": "2",
+      "selectedService": "Ultrasound",
+      "appointmentDate": "2026-01-08",
+      "appointmentTime": "11:19",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        2,
+        3
+      ],
+      "id": 4
+    },
+    {
+      "patientId": "5",
+      "doctorId": "2",
+      "selectedService": "X-Ray",
+      "appointmentDate": "2026-01-16",
+      "appointmentTime": "11:22",
+      "appointmentNotes": "",
+      "suggestedMedicines": [],
+      "id": 5
+    },
+    {
+      "patientId": "5",
+      "doctorId": "5",
+      "selectedService": "General Consultation",
+      "appointmentDate": "2026-02-04",
+      "appointmentTime": "11:28",
+      "appointmentNotes": "",
+      "suggestedMedicines": [],
+      "id": 6
+    },
+    {
+      "patientId": "5",
+      "doctorId": "6",
+      "selectedService": "Health Checkup",
+      "appointmentDate": "2026-01-30",
+      "appointmentTime": "12:29",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "id": 7
+    },
+    {
+      "patientId": "6",
+      "doctorId": "6",
+      "selectedService": "Health Checkup",
+      "appointmentDate": "2026-01-23",
+      "appointmentTime": "13:56",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        4,
+        5
+      ],
+      "id": 8
+    },
+    {
+      "patientId": "5",
+      "doctorId": "6",
+      "selectedService": "Dental Checkup",
+      "appointmentDate": "2026-01-22",
+      "appointmentTime": "16:05",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        5
+      ],
+      "id": 9
+    },
+    {
+      "patientId": "1",
+      "doctorId": "6",
+      "selectedService": "ECG (Electrocardiogram)",
+      "appointmentDate": "2026-01-29",
+      "appointmentTime": "18:10",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        2,
+        6
+      ],
+      "id": 10
+    },
+    {
+      "patientId": "6",
+      "doctorId": "3",
+      "selectedService": "Skin Consultation",
+      "appointmentDate": "2026-01-31",
+      "appointmentTime": "16:21",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "id": 11
+    },
+    {
+      "patientId": "7",
+      "doctorId": "1",
+      "selectedService": "Health Checkup",
+      "appointmentDate": "2026-01-24",
+      "appointmentTime": "15:30",
+      "appointmentNotes": "",
+      "suggestedMedicines": [
+        3,
+        4,
+        5
+      ],
+      "id": 12
+    }
+  ],
+  "medicines": [
+    {
+      "id": 1,
+      "name": "Paracetamol",
+      "type": "Tablet",
+      "dosage": "500 mg"
+    },
+    {
+      "id": 2,
+      "name": "Amoxicillin",
+      "type": "Capsule",
+      "dosage": "250 mg"
+    },
+    {
+      "id": 3,
+      "name": "Cough Syrup DX",
+      "type": "Syrup",
+      "dosage": "10 ml"
+    },
+    {
+      "id": 4,
+      "name": "Insulin",
+      "type": "Injection",
+      "dosage": "20 units"
+    },
+    {
+      "id": 5,
+      "name": "Ibuprofen",
+      "type": "Tablet",
+      "dosage": "400 mg"
+    },
+    {
+      "id": 6,
+      "name": "Azithromycin",
+      "type": "Tablet",
+      "dosage": "500 mg"
+    }
+  ]
+}
